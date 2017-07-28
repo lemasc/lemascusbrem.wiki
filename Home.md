@@ -1,1 +1,1 @@
-Welcome to the lemascusbrem wiki!
+Redirect to [Quick Installation](https://github.com/lemasc/lemascusbrem/wiki/Quick-Installation)
